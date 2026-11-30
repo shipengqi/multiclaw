@@ -34,9 +34,9 @@
     "dev": "tsx src/index.ts"
   },
   "dependencies": {
-    "@agentclientprotocol/claude-agent-acp": "^0.109.0",
-    "@agentclientprotocol/codex-acp": "^2.8.0",
-    "@inquirer/prompts": "^8.8.0",
+    "@agentclientprotocol/claude-agent-acp": "^0.113.0",
+    "@agentclientprotocol/codex-acp": "^2.12.1",
+    "@inquirer/prompts": "^8.8.1",
     "@multiclawcli/core": "workspace:*",
     "@multiclawcli/dashboard": "workspace:*",
     "commander": "^15.1.0",
