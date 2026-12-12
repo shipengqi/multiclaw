@@ -148,8 +148,6 @@ vite.config.ts.timestamp-*
 # Turbo Repo
 .turbo
 
-graft
-
 # Claude Code local settings (machine-specific)
 .claude/settings.local.json
 
@@ -162,3 +160,6 @@ scripts/
 # WorkBuddy AI local memory (agent-local, not shared)
 .workbuddy-ai/
 .workbuddy/memory/
+
+# Trail code: generated local index
+/.trail/cache/
